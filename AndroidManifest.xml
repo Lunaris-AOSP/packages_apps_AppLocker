@@ -25,6 +25,7 @@
         android:protectionLevel="signature"/>
     <uses-permission android:name="com.android.applocker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
     <application
+        android:persistent="true"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
         android:label="AppLocker"
         android:icon="@drawable/lock_icon"
